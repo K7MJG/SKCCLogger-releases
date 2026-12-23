@@ -3,40 +3,40 @@
 Log manager for the
 [Straight Key Century Club (SKCC)](https://skccgroup.com).
 
-## Latest Version: v1.3.2
+## Latest Version: v1.3.3
 
 | Platform | Notes | Download |
 | --- | --- | --- |
-| Windows (64-bit) | Most Windows PCs (Windows 10/11) | [skcclogger-windows-amd64-v1.3.2.zip][win64] |
-| Windows (32-bit) | Older 32-bit Windows PCs | [skcclogger-windows-x86-v1.3.2.zip][win32] |
-| macOS (Apple Silicon) | Mac with M1/M2/M3/M4 chip (2020 or newer) | [skcclogger-macos-arm64-v1.3.2.tar.gz][mac-arm] |
-| macOS (Intel) | Mac with Intel chip (macOS 12 Monterey or newer) | [skcclogger-macos-intel-v1.3.2.tar.gz][mac-intel] |
-| macOS (Intel, older) | Mac with Intel chip running macOS 10.14 Mojave through 11 Big Sur | [skcclogger-macos-intel-mojave-v1.3.2.tar.gz][mac-mojave] |
+| Windows (64-bit) | Most Windows PCs (Windows 10/11) | [skcclogger-windows-amd64-v1.3.3.zip][win64] |
+| Windows (32-bit) | Older 32-bit Windows PCs | [skcclogger-windows-x86-v1.3.3.zip][win32] |
+| macOS (Apple Silicon) | Mac with M1/M2/M3/M4 chip (2020 or newer) | [skcclogger-macos-arm64-v1.3.3.tar.gz][mac-arm] |
+| macOS (Intel) | Mac with Intel chip (macOS 12 Monterey or newer) | [skcclogger-macos-intel-v1.3.3.tar.gz][mac-intel] |
+| macOS (Intel, older) | Mac with Intel chip running macOS 10.14 Mojave through 11 Big Sur | [skcclogger-macos-intel-mojave-v1.3.3.tar.gz][mac-mojave] |
 | Linux (64-bit) | Most desktop Linux PCs | [.deb][linux-amd64-deb] / [.rpm][linux-amd64-rpm] / [Arch][linux-amd64-arch] |
 | Linux (ARM 64-bit) | ARM-based Linux (e.g., Raspberry Pi 4/5 with 64-bit OS) | [.deb][linux-arm64-deb] / [.rpm][linux-arm64-rpm] / [Arch][linux-arm64-arch] |
-| Linux (32-bit) | Older 32-bit Linux PCs | [skcclogger-linux-x86-v1.3.2][linux-x86] |
-| Linux (Raspberry Pi) | Raspberry Pi with 32-bit OS | [skcclogger-linux-armhf-v1.3.2][linux-armhf] |
+| Linux (32-bit) | Older 32-bit Linux PCs | [skcclogger-linux-x86-v1.3.3][linux-x86] |
+| Linux (Raspberry Pi) | Raspberry Pi with 32-bit OS | [skcclogger-linux-armhf-v1.3.3][linux-armhf] |
 
-[win64]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.2/skcclogger-windows-amd64-v1.3.2.zip
-[win32]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.2/skcclogger-windows-x86-v1.3.2.zip
-[mac-arm]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.2/skcclogger-macos-arm64-v1.3.2.tar.gz
-[mac-intel]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.2/skcclogger-macos-intel-v1.3.2.tar.gz
-[mac-mojave]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.2/skcclogger-macos-intel-mojave-v1.3.2.tar.gz
-[linux-amd64-deb]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.2/skcclogger-linux-amd64-v1.3.2.deb
-[linux-amd64-rpm]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.2/skcclogger-linux-amd64-v1.3.2.rpm
-[linux-arm64-deb]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.2/skcclogger-linux-arm64-v1.3.2.deb
-[linux-arm64-rpm]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.2/skcclogger-linux-arm64-v1.3.2.rpm
-[linux-amd64-arch]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.2/skcclogger-linux-amd64-arch-v1.3.2.pkg.tar.zst
-[linux-arm64-arch]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.2/skcclogger-linux-arm64-arch-v1.3.2.pkg.tar.zst
-[linux-x86]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.2/skcclogger-linux-x86-v1.3.2
-[linux-armhf]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.2/skcclogger-linux-armhf-v1.3.2
+[win64]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.3/skcclogger-windows-amd64-v1.3.3.zip
+[win32]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.3/skcclogger-windows-x86-v1.3.3.zip
+[mac-arm]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.3/skcclogger-macos-arm64-v1.3.3.tar.gz
+[mac-intel]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.3/skcclogger-macos-intel-v1.3.3.tar.gz
+[mac-mojave]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.3/skcclogger-macos-intel-mojave-v1.3.3.tar.gz
+[linux-amd64-deb]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.3/skcclogger-linux-amd64-v1.3.3.deb
+[linux-amd64-rpm]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.3/skcclogger-linux-amd64-v1.3.3.rpm
+[linux-arm64-deb]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.3/skcclogger-linux-arm64-v1.3.3.deb
+[linux-arm64-rpm]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.3/skcclogger-linux-arm64-v1.3.3.rpm
+[linux-amd64-arch]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.3/skcclogger-linux-amd64-arch-v1.3.3.pkg.tar.zst
+[linux-arm64-arch]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.3/skcclogger-linux-arm64-arch-v1.3.3.pkg.tar.zst
+[linux-x86]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.3/skcclogger-linux-x86-v1.3.3
+[linux-armhf]: https://github.com/K7MJG/SKCCLogger-releases/releases/download/v1.3.3/skcclogger-linux-armhf-v1.3.3
 
 ## Checksums and Platform Notes
 
 The [full release page][release-page] includes MD5 checksums and
 platform-specific README files with detailed installation instructions.
 
-[release-page]: https://github.com/K7MJG/SKCCLogger-releases/releases/tag/v1.3.2
+[release-page]: https://github.com/K7MJG/SKCCLogger-releases/releases/tag/v1.3.3
 
 ## Installation
 
